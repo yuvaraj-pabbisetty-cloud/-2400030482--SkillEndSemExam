@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+</head>
+<body>
+
+<h2>Student Feedback Form</h2>
+
+<form action="submit.php" method="post" enctype="multipart/form-data">
+    
+    <label>Student Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Student ID:</label><br>
+    <input type="text" name="student_id"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Course:</label><br>
+    <select name="course">
+        <option>Computer Networks</option>
+        <option>Data Structures</option>
+        <option>Database Systems</option>
+    </select><br><br>
+
+    <label>Feedback:</label><br>
+    <textarea name="feedback" rows="4" cols="40"></textarea><br><br>
+
+    <label>Upload File (Optional):</label><br>
+    <input type="file" name="file"><br><br>
+
+    <button type="submit">Submit Feedback</button>
+
+</form>
+
+</body>
+</html>
